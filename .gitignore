@@ -1,0 +1,8 @@
+models/
+dist/
+build/
+.venv/
+__pycache__/
+*.gguf
+*.exe
+*.spec
