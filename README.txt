@@ -1,5 +1,5 @@
 ================================================================================
-AI Plugin & App Builder (Unlimited Local + Free Cloud)
+AI Plugin & App Builder (Unlimited Local + Free Cloud) v1.2.0
 ================================================================================
 
 OVERVIEW
@@ -29,22 +29,23 @@ QUICK START (DOUBLE-CLICK)
    (or falls back to ai_plugin_builder.py if the compiled .exe is removed).
 
 
-USING THE DESKTOP APP
----------------------
-1. Engine Mode:
-   - Local Offline - KoboldCpp (No Caps):
-     Defaults to http://localhost:5001/v1 (unlimited offline generation).
-   - Google AI Studio (Free Cloud API):
-     Defaults to https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
-     and model gemini-2.5-flash. Enter your Google AI Studio API Key.
-2. Click "Test Connection" to confirm the local server or cloud API responds.
-3. Set your Plugin/Project Slug (e.g., my-custom-plugin) and adjust the
-   System Rulebook if needed (pre-filled with WordPress security best practices:
-   ABSPATH, capability checks, nonces, sanitization, escaping).
-4. Describe what to build under "What should we build?" and click "Generate Files".
-5. Review or edit any generated file in the right-hand Code Viewer & Editor,
-   copy individual files, save all files to a folder, or click "Export .ZIP"
-   to package everything cleanly inside <slug>/.
+USING THE DESKTOP APP (3-PANE ANTIGRAVITY STUDIO)
+-------------------------------------------------
+1. Left Activity Rail & Sidebar:
+   - Explorer: Nested folder/file tree of all generated project files.
+   - Engine Settings: Switch between Local Offline (KoboldCpp,
+     http://localhost:5001/v1) and Google AI Studio (gemini-2.5-flash), set
+     Server URL or masked API Key, Test Connection, Model Name, and Project Slug.
+   - System Rulebook: Pre-filled with WordPress security best practices
+     (ABSPATH, capability checks, nonces, sanitization, escaping).
+   - GitHub Sync: One-click Pull from GitHub / Push to GitHub.
+2. Center Tabbed Code Studio & Terminal:
+   - Open multiple files in tabs with breadcrumb navigation, syntax
+     highlighting, line numbers, Copy, Save All, and Export .ZIP (<slug>/).
+   - Toggle "Terminal" in the header to inspect live generation & Git logs.
+3. Right Agent Chat Pane:
+   - Describe what to build (Ctrl+Enter to generate) and iterate across turns;
+     click any file chip in the Agent response to jump directly to its tab.
 
 
 GITHUB SYNC (https://github.com/website4uza)
